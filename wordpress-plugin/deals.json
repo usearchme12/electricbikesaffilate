@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Reight Good Bikes - Multi-Source E-Bike Deals Hub",
-    "last_updated": "2026-12-06 23:54:27",
+    "last_updated": "2026-12-07 18:26:03",
     "total_deals": 126,
     "sources_scanned": [
       "E-BikeShop.co.uk",
@@ -57,11 +57,11 @@
       "first_seen": "2026-09-09",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:23.159Z",
+      "last_verified": "2026-12-07T18:25:58.748Z",
       "lowest_price_30d": 799,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "dyu_cycle_uk_15244701237616",
@@ -91,11 +91,11 @@
       "first_seen": "2026-09-09",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:24.161Z",
+      "last_verified": "2026-12-07T18:25:59.664Z",
       "lowest_price_30d": 779,
       "is_lowest_price_30d": false,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "fiido_uk_9812103627053",
@@ -125,11 +125,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:25.127Z",
+      "last_verified": "2026-12-07T18:26:01.167Z",
       "lowest_price_30d": 999,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.199Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "fiido_uk_8646545178925",
@@ -159,11 +159,45 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:25.310Z",
+      "last_verified": "2026-12-07T18:26:01.302Z",
       "lowest_price_30d": 999,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.199Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
+    },
+    {
+      "id": "cyrusher_uk_8992605634773",
+      "title": "Loop 2.0 City Folding E-Bike (Black)",
+      "brand": "Cyrusher United Kingdom",
+      "retailer": "Cyrusher UK",
+      "country": "UK",
+      "currency": "GBP",
+      "symbol": "£",
+      "category": "Folding",
+      "dealBucket": "🔥 Mega Deal",
+      "dealScore": 85.3,
+      "valueScore": 85.3,
+      "motor_power": "250W Road Legal",
+      "battery": "Specification not confirmed",
+      "range_miles": "See retailer listing",
+      "max_speed": "15.5 mph (EAPC)",
+      "is_uk_legal": true,
+      "rrp": 1199,
+      "sale_price": 699,
+      "price_from": true,
+      "savings_amount": 500,
+      "discount_percentage": 42,
+      "image": "https://cdn.shopify.com/s/files/1/0627/5861/7301/files/Cyrusher-Loop-City-Folding-E-Bike-Main-Black-07.jpg?v=1784881157",
+      "url": "https://www.cyrusher.co.uk/products/loop?variant=51590266290389",
+      "badge_text": "SAVE £500 (42% OFF)",
+      "first_seen": "2026-09-09",
+      "is_new": false,
+      "is_cached": false,
+      "last_verified": "2026-12-07T18:26:02.391Z",
+      "lowest_price_30d": 699,
+      "is_lowest_price_30d": true,
+      "price_drop_amount": 0,
+      "last_checked": "2026-12-07T18:26:03.138Z"
     },
     {
       "id": "engwe_uk_8391383548086",
@@ -193,11 +227,11 @@
       "first_seen": "2026-09-09",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:23.159Z",
+      "last_verified": "2026-12-07T18:25:58.748Z",
       "lowest_price_30d": 1548,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "dyu_cycle_uk_15496269037936",
@@ -227,11 +261,11 @@
       "first_seen": "2026-11-18",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:24.161Z",
+      "last_verified": "2026-12-07T18:25:59.664Z",
       "lowest_price_30d": 1509,
       "is_lowest_price_30d": false,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "cyrusher_uk_8970135240917",
@@ -261,11 +295,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:26.547Z",
+      "last_verified": "2026-12-07T18:26:02.391Z",
       "lowest_price_30d": 899,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.199Z"
+      "last_checked": "2026-12-07T18:26:03.138Z"
     },
     {
       "id": "dyu_cycle_uk_15437145866608",
@@ -295,11 +329,11 @@
       "first_seen": "2026-10-20",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:24.161Z",
+      "last_verified": "2026-12-07T18:25:59.664Z",
       "lowest_price_30d": 678,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15205986697600",
@@ -329,11 +363,11 @@
       "first_seen": "2026-11-12",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.663Z",
+      "last_verified": "2026-12-07T18:25:57.615Z",
       "lowest_price_30d": 2399,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "dyu_cycle_uk_8271011086500",
@@ -363,45 +397,11 @@
       "first_seen": "2026-11-16",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:24.161Z",
+      "last_verified": "2026-12-07T18:25:59.664Z",
       "lowest_price_30d": 499,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
-    },
-    {
-      "id": "cyrusher_uk_7573041316053",
-      "title": "XF800 PRO Mountain E-Bike (Grey)",
-      "brand": "Cyrusher United Kingdom",
-      "retailer": "Cyrusher UK",
-      "country": "UK",
-      "currency": "GBP",
-      "symbol": "£",
-      "category": "Fat Tyre",
-      "dealBucket": "🔥 Mega Deal",
-      "dealScore": 76,
-      "valueScore": 76,
-      "motor_power": "Specification not confirmed",
-      "battery": "Specification not confirmed",
-      "range_miles": "See retailer listing",
-      "max_speed": "Check retailer listing",
-      "is_uk_legal": false,
-      "rrp": 1699,
-      "sale_price": 1099,
-      "price_from": true,
-      "savings_amount": 600,
-      "discount_percentage": 35,
-      "image": "https://cdn.shopify.com/s/files/1/0627/5861/7301/files/Cyrusher-XF800-PRO-Full-suspension-E-Bike-Main-Grey-05.jpg?v=1794379623",
-      "url": "https://www.cyrusher.co.uk/products/xf800-ebike?variant=68171491672277",
-      "badge_text": "SAVE £600 (35% OFF)",
-      "first_seen": "2026-12-04",
-      "is_new": true,
-      "is_cached": false,
-      "last_verified": "2026-12-06T23:54:26.547Z",
-      "lowest_price_30d": 1099,
-      "is_lowest_price_30d": true,
-      "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.199Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_8142661452014",
@@ -431,11 +431,45 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:22.661Z",
+      "last_verified": "2026-12-07T18:25:58.361Z",
       "lowest_price_30d": 1849,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
+    },
+    {
+      "id": "cyrusher_uk_8796910616789",
+      "title": "Kommoda 3.0, Step-through Ebike (Green)",
+      "brand": "Cyrusher United Kingdom",
+      "retailer": "Cyrusher UK",
+      "country": "UK",
+      "currency": "GBP",
+      "symbol": "£",
+      "category": "Fat Tyre",
+      "dealBucket": "🔥 Mega Deal",
+      "dealScore": 74,
+      "valueScore": 74,
+      "motor_power": "Specification not confirmed",
+      "battery": "Specification not confirmed",
+      "range_miles": "See retailer listing",
+      "max_speed": "Check retailer listing",
+      "is_uk_legal": false,
+      "rrp": 1799,
+      "sale_price": 1199,
+      "price_from": true,
+      "savings_amount": 600,
+      "discount_percentage": 33,
+      "image": "https://cdn.shopify.com/s/files/1/0627/5861/7301/files/Cyrusher-E-Bike-Kommoda3.0-Main-Green-1.jpg?v=1774320844",
+      "url": "https://www.cyrusher.co.uk/products/kommoda-2-0?variant=50445615399125",
+      "badge_text": "SAVE £600 (33% OFF)",
+      "first_seen": "2026-09-09",
+      "is_new": false,
+      "is_cached": false,
+      "last_verified": "2026-12-07T18:26:02.391Z",
+      "lowest_price_30d": 1199,
+      "is_lowest_price_30d": true,
+      "price_drop_amount": 100,
+      "last_checked": "2026-12-07T18:26:03.138Z"
     },
     {
       "id": "fiido_uk_9391047573805",
@@ -465,11 +499,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:25.127Z",
+      "last_verified": "2026-12-07T18:26:01.167Z",
       "lowest_price_30d": 1636,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.199Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_8142670495982",
@@ -499,11 +533,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:22.660Z",
+      "last_verified": "2026-12-07T18:25:58.361Z",
       "lowest_price_30d": 2299,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_8169071608046",
@@ -533,11 +567,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:22.660Z",
+      "last_verified": "2026-12-07T18:25:58.361Z",
       "lowest_price_30d": 3399,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "dyu_cycle_uk_15496272019824",
@@ -567,11 +601,11 @@
       "first_seen": "2026-11-18",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:24.161Z",
+      "last_verified": "2026-12-07T18:25:59.664Z",
       "lowest_price_30d": 1298,
       "is_lowest_price_30d": false,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "pedalgo_uk_10304863633672",
@@ -601,11 +635,11 @@
       "first_seen": "2026-10-23",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:24.605Z",
+      "last_verified": "2026-12-07T18:26:00.490Z",
       "lowest_price_30d": 2000,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "dyu_cycle_uk_8271010791588",
@@ -635,11 +669,11 @@
       "first_seen": "2026-11-02",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:24.161Z",
+      "last_verified": "2026-12-07T18:25:59.664Z",
       "lowest_price_30d": 639,
       "is_lowest_price_30d": false,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "fiido_uk_8646528860461",
@@ -669,11 +703,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:25.127Z",
+      "last_verified": "2026-12-07T18:26:01.167Z",
       "lowest_price_30d": 999,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.199Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "cyrusher_uk_9237707325653",
@@ -703,11 +737,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:26.547Z",
+      "last_verified": "2026-12-07T18:26:02.391Z",
       "lowest_price_30d": 1199,
       "is_lowest_price_30d": false,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.199Z"
+      "last_checked": "2026-12-07T18:26:03.138Z"
     },
     {
       "id": "cyrusher_uk_8972121047253",
@@ -737,45 +771,45 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:26.547Z",
+      "last_verified": "2026-12-07T18:26:02.391Z",
       "lowest_price_30d": 1199,
       "is_lowest_price_30d": false,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.199Z"
+      "last_checked": "2026-12-07T18:26:03.138Z"
     },
     {
-      "id": "cyrusher_uk_8796910616789",
-      "title": "Kommoda 3.0, Step-through Ebike (Green)",
+      "id": "cyrusher_uk_8905427812565",
+      "title": "Glider Cargo E-Bike (Blue)",
       "brand": "Cyrusher United Kingdom",
       "retailer": "Cyrusher UK",
       "country": "UK",
       "currency": "GBP",
       "symbol": "£",
-      "category": "Fat Tyre",
+      "category": "Cargo",
       "dealBucket": "🔥 Mega Deal",
       "dealScore": 66.3,
       "valueScore": 66.3,
       "motor_power": "Specification not confirmed",
-      "battery": "Specification not confirmed",
+      "battery": "2080Wh (52V 40Ah)",
       "range_miles": "See retailer listing",
       "max_speed": "Check retailer listing",
       "is_uk_legal": false,
       "rrp": 1799,
       "sale_price": 1299,
-      "price_from": true,
+      "price_from": false,
       "savings_amount": 500,
       "discount_percentage": 28,
-      "image": "https://cdn.shopify.com/s/files/1/0627/5861/7301/files/Cyrusher-E-Bike-Kommoda3.0-Main-Green-1.jpg?v=1774320844",
-      "url": "https://www.cyrusher.co.uk/products/kommoda-2-0?variant=50445615399125",
+      "image": "https://cdn.shopify.com/s/files/1/0627/5861/7301/files/GliderwithBag-3.jpg?v=1764129891",
+      "url": "https://www.cyrusher.co.uk/products/glider?variant=51166880235733",
       "badge_text": "SAVE £500 (28% OFF)",
       "first_seen": "2026-09-09",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:26.547Z",
-      "lowest_price_30d": 1199,
-      "is_lowest_price_30d": false,
-      "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.199Z"
+      "last_verified": "2026-12-07T18:26:02.391Z",
+      "lowest_price_30d": 1299,
+      "is_lowest_price_30d": true,
+      "price_drop_amount": 200,
+      "last_checked": "2026-12-07T18:26:03.138Z"
     },
     {
       "id": "e_bikeshop_co_uk_8640443187438",
@@ -805,11 +839,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:22.173Z",
+      "last_verified": "2026-12-07T18:25:58.033Z",
       "lowest_price_30d": 3199,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_8169063448814",
@@ -839,11 +873,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:22.660Z",
+      "last_verified": "2026-12-07T18:25:58.361Z",
       "lowest_price_30d": 5599,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "cyrusher_uk_9445342740693",
@@ -873,11 +907,45 @@
       "first_seen": "2026-09-09",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:26.546Z",
+      "last_verified": "2026-12-07T18:26:02.391Z",
       "lowest_price_30d": 799,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.199Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
+    },
+    {
+      "id": "cyrusher_uk_9343680282837",
+      "title": "Kommoda Pro Step-through Electric Bike (Blue)",
+      "brand": "Cyrusher",
+      "retailer": "Cyrusher UK",
+      "country": "UK",
+      "currency": "GBP",
+      "symbol": "£",
+      "category": "Fat Tyre",
+      "dealBucket": "🔥 Mega Deal",
+      "dealScore": 64.3,
+      "valueScore": 64.3,
+      "motor_power": "250W Road Legal",
+      "battery": "1040Wh (52V 20Ah)",
+      "range_miles": "See retailer listing",
+      "max_speed": "15.5 mph (EAPC)",
+      "is_uk_legal": true,
+      "rrp": 1899,
+      "sale_price": 1399,
+      "price_from": true,
+      "savings_amount": 500,
+      "discount_percentage": 26,
+      "image": "https://cdn.shopify.com/s/files/1/0627/5861/7301/files/Cyrusher-kommoda-pro-SUV-E-Bike-Blue-5.jpg?v=1783494579",
+      "url": "https://www.cyrusher.co.uk/products/kommoda-pro?variant=53724753395925",
+      "badge_text": "SAVE £500 (26% OFF)",
+      "first_seen": "2026-09-10",
+      "is_new": false,
+      "is_cached": false,
+      "last_verified": "2026-12-07T18:26:02.391Z",
+      "lowest_price_30d": 1399,
+      "is_lowest_price_30d": true,
+      "price_drop_amount": 100,
+      "last_checked": "2026-12-07T18:26:03.138Z"
     },
     {
       "id": "leisure_lakes_merida_eone_sixty_7000",
@@ -905,11 +973,11 @@
       "badge_text": "SAVE £2401 (38% OFF)",
       "first_seen": "2026-09-09",
       "is_new": false,
-      "last_verified": "2026-12-06T23:54:27.193Z",
+      "last_verified": "2026-12-07T18:26:03.132Z",
       "lowest_price_30d": 3999,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.199Z",
+      "last_checked": "2026-12-07T18:26:03.138Z",
       "is_cached": false
     },
     {
@@ -940,11 +1008,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.031Z",
+      "last_verified": "2026-12-07T18:25:57.057Z",
       "lowest_price_30d": 5499,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.136Z"
     },
     {
       "id": "e_bikeshop_co_uk_8670930403566",
@@ -974,11 +1042,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:22.173Z",
+      "last_verified": "2026-12-07T18:25:58.033Z",
       "lowest_price_30d": 2299,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15351325852032",
@@ -1008,11 +1076,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.031Z",
+      "last_verified": "2026-12-07T18:25:57.057Z",
       "lowest_price_30d": 3999,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.136Z"
     },
     {
       "id": "tenways_15008551371137",
@@ -1040,13 +1108,13 @@
       "url": "https://uk.tenways.com/products/cgo600-pro?variant=54106712703361",
       "badge_text": "SAVE £400 (25% OFF)",
       "first_seen": "2026-12-04",
-      "is_new": true,
+      "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:27.192Z",
+      "last_verified": "2026-12-07T18:26:03.131Z",
       "lowest_price_30d": 1149,
       "is_lowest_price_30d": false,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.199Z"
+      "last_checked": "2026-12-07T18:26:03.138Z"
     },
     {
       "id": "e_bikeshop_co_uk_8137729704174",
@@ -1076,11 +1144,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:22.661Z",
+      "last_verified": "2026-12-07T18:25:58.361Z",
       "lowest_price_30d": 5299,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_8140451643630",
@@ -1110,11 +1178,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:22.661Z",
+      "last_verified": "2026-12-07T18:25:58.361Z",
       "lowest_price_30d": 5599,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_8140434374894",
@@ -1144,11 +1212,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:22.661Z",
+      "last_verified": "2026-12-07T18:25:58.361Z",
       "lowest_price_30d": 5999,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_8132004741358",
@@ -1178,11 +1246,45 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:22.661Z",
+      "last_verified": "2026-12-07T18:25:58.361Z",
       "lowest_price_30d": 3699,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
+    },
+    {
+      "id": "cyrusher_uk_7986263949525",
+      "title": "Trax 2.0 All-Terrain Electric Bike (Orange)",
+      "brand": "Cyrusher United Kingdom",
+      "retailer": "Cyrusher UK",
+      "country": "UK",
+      "currency": "GBP",
+      "symbol": "£",
+      "category": "Fat Tyre",
+      "dealBucket": "🔥 Mega Deal",
+      "dealScore": 58.7,
+      "valueScore": 58.7,
+      "motor_power": "Specification not confirmed",
+      "battery": "Specification not confirmed",
+      "range_miles": "See retailer listing",
+      "max_speed": "Check retailer listing",
+      "is_uk_legal": false,
+      "rrp": 2799,
+      "sale_price": 2099,
+      "price_from": true,
+      "savings_amount": 700,
+      "discount_percentage": 25,
+      "image": "https://cdn.shopify.com/s/files/1/0627/5861/7301/files/Cyrusher-E-Bike-Trax2.0-Main-Blue-11.jpg?v=1767939260",
+      "url": "https://www.cyrusher.co.uk/products/trax-ebike?variant=44009380020437",
+      "badge_text": "SAVE £700 (25% OFF)",
+      "first_seen": "2026-09-09",
+      "is_new": false,
+      "is_cached": false,
+      "last_verified": "2026-12-07T18:26:02.391Z",
+      "lowest_price_30d": 1999,
+      "is_lowest_price_30d": false,
+      "price_drop_amount": 200,
+      "last_checked": "2026-12-07T18:26:03.138Z"
     },
     {
       "id": "cyrusher_uk_9006660387029",
@@ -1212,11 +1314,11 @@
       "first_seen": "2026-09-09",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:26.547Z",
+      "last_verified": "2026-12-07T18:26:02.391Z",
       "lowest_price_30d": 1399,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.199Z"
+      "last_checked": "2026-12-07T18:26:03.138Z"
     },
     {
       "id": "cyrusher_uk_8832694321365",
@@ -1246,45 +1348,11 @@
       "first_seen": "2026-09-09",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:26.547Z",
+      "last_verified": "2026-12-07T18:26:02.391Z",
       "lowest_price_30d": 1399,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.199Z"
-    },
-    {
-      "id": "cyrusher_uk_9343680282837",
-      "title": "Kommoda Pro Step-through Electric Bike (Blue)",
-      "brand": "Cyrusher",
-      "retailer": "Cyrusher UK",
-      "country": "UK",
-      "currency": "GBP",
-      "symbol": "£",
-      "category": "Fat Tyre",
-      "dealBucket": "🔥 Mega Deal",
-      "dealScore": 56.7,
-      "valueScore": 56.7,
-      "motor_power": "250W Road Legal",
-      "battery": "1040Wh (52V 20Ah)",
-      "range_miles": "See retailer listing",
-      "max_speed": "15.5 mph (EAPC)",
-      "is_uk_legal": true,
-      "rrp": 1899,
-      "sale_price": 1499,
-      "price_from": true,
-      "savings_amount": 400,
-      "discount_percentage": 21,
-      "image": "https://cdn.shopify.com/s/files/1/0627/5861/7301/files/Cyrusher-kommoda-pro-SUV-E-Bike-Blue-5.jpg?v=1783494579",
-      "url": "https://www.cyrusher.co.uk/products/kommoda-pro?variant=53724753395925",
-      "badge_text": "SAVE £400 (21% OFF)",
-      "first_seen": "2026-09-10",
-      "is_new": false,
-      "is_cached": false,
-      "last_verified": "2026-12-06T23:54:26.547Z",
-      "lowest_price_30d": 1399,
-      "is_lowest_price_30d": false,
-      "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.199Z"
+      "last_checked": "2026-12-07T18:26:03.138Z"
     },
     {
       "id": "e_bikeshop_co_uk_8641040187630",
@@ -1314,11 +1382,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:22.173Z",
+      "last_verified": "2026-12-07T18:25:58.032Z",
       "lowest_price_30d": 3999,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_14989695353216",
@@ -1348,11 +1416,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.663Z",
+      "last_verified": "2026-12-07T18:25:57.616Z",
       "lowest_price_30d": 5499,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_8428162941166",
@@ -1382,11 +1450,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:22.173Z",
+      "last_verified": "2026-12-07T18:25:58.033Z",
       "lowest_price_30d": 6599,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15363973841280",
@@ -1416,11 +1484,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.030Z",
+      "last_verified": "2026-12-07T18:25:57.056Z",
       "lowest_price_30d": 1999,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.197Z"
+      "last_checked": "2026-12-07T18:26:03.136Z"
     },
     {
       "id": "e_bikeshop_co_uk_15364002873728",
@@ -1450,15 +1518,15 @@
       "first_seen": "2026-10-26",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.032Z",
+      "last_verified": "2026-12-07T18:25:57.057Z",
       "lowest_price_30d": 1999,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.136Z"
     },
     {
       "id": "e_bikeshop_co_uk_15274220552576",
-      "title": "Orbea Rise LT H20 2026 (630Wh) (M 41cm / Bumblebee Yellow)",
+      "title": "Orbea Rise LT H20 2026 (630Wh) (M 41cm / Diamond Black)",
       "brand": "Orbea Electric Bikes",
       "retailer": "E-BikeShop UK",
       "country": "UK",
@@ -1479,16 +1547,16 @@
       "savings_amount": 1400,
       "discount_percentage": 29,
       "image": "https://cdn.shopify.com/s/files/1/0609/4838/1934/files/Orbea-Rise-LT-H20-630Wh-2026-Electric-Bike-Diamond-Black.jpg?v=1758122658",
-      "url": "https://www.e-bikeshop.co.uk/products/electric-bike-orbea-rise-lt-h20-2026?variant=56372099907968",
+      "url": "https://www.e-bikeshop.co.uk/products/electric-bike-orbea-rise-lt-h20-2026?variant=56372099875200",
       "badge_text": "SAVE £1400 (29% OFF)",
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.662Z",
+      "last_verified": "2026-12-07T18:25:57.615Z",
       "lowest_price_30d": 3399,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_8278238429422",
@@ -1518,11 +1586,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:22.660Z",
+      "last_verified": "2026-12-07T18:25:58.361Z",
       "lowest_price_30d": 3899,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15351333126528",
@@ -1552,11 +1620,11 @@
       "first_seen": "2026-09-09",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.032Z",
+      "last_verified": "2026-12-07T18:25:57.057Z",
       "lowest_price_30d": 3399,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.136Z"
     },
     {
       "id": "e_bikeshop_co_uk_8670962221294",
@@ -1586,11 +1654,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:22.173Z",
+      "last_verified": "2026-12-07T18:25:58.032Z",
       "lowest_price_30d": 2799,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_8670959993070",
@@ -1620,11 +1688,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:22.173Z",
+      "last_verified": "2026-12-07T18:25:58.032Z",
       "lowest_price_30d": 2799,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15274346316160",
@@ -1654,11 +1722,11 @@
       "first_seen": "2026-11-12",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.662Z",
+      "last_verified": "2026-12-07T18:25:57.614Z",
       "lowest_price_30d": 4549,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.136Z"
     },
     {
       "id": "e_bikeshop_co_uk_8428171329774",
@@ -1688,11 +1756,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:22.173Z",
+      "last_verified": "2026-12-07T18:25:58.033Z",
       "lowest_price_30d": 5299,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_8428174934254",
@@ -1722,11 +1790,11 @@
       "first_seen": "2026-11-12",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:22.173Z",
+      "last_verified": "2026-12-07T18:25:58.033Z",
       "lowest_price_30d": 4999,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15351321559424",
@@ -1756,11 +1824,11 @@
       "first_seen": "2026-09-09",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.032Z",
+      "last_verified": "2026-12-07T18:25:57.057Z",
       "lowest_price_30d": 4499,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.136Z"
     },
     {
       "id": "e_bikeshop_co_uk_15273308094848",
@@ -1790,11 +1858,11 @@
       "first_seen": "2026-11-12",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.662Z",
+      "last_verified": "2026-12-07T18:25:57.613Z",
       "lowest_price_30d": 3499,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.136Z"
     },
     {
       "id": "e_bikeshop_co_uk_15273253011840",
@@ -1824,11 +1892,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.663Z",
+      "last_verified": "2026-12-07T18:25:57.615Z",
       "lowest_price_30d": 6249,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_14962267423104",
@@ -1858,11 +1926,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:22.172Z",
+      "last_verified": "2026-12-07T18:25:58.032Z",
       "lowest_price_30d": 3699,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_14962260509056",
@@ -1892,11 +1960,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:22.173Z",
+      "last_verified": "2026-12-07T18:25:58.032Z",
       "lowest_price_30d": 3899,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_8670953701614",
@@ -1926,11 +1994,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:22.173Z",
+      "last_verified": "2026-12-07T18:25:58.033Z",
       "lowest_price_30d": 2599,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_8670948983022",
@@ -1960,11 +2028,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:22.173Z",
+      "last_verified": "2026-12-07T18:25:58.033Z",
       "lowest_price_30d": 2599,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "tenways_15002055803265",
@@ -1992,13 +2060,13 @@
       "url": "https://uk.tenways.com/products/cgo800s?variant=54082473460097",
       "badge_text": "SAVE £300 (18% OFF)",
       "first_seen": "2026-12-04",
-      "is_new": true,
+      "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:27.192Z",
+      "last_verified": "2026-12-07T18:26:03.131Z",
       "lowest_price_30d": 1349,
       "is_lowest_price_30d": false,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.199Z"
+      "last_checked": "2026-12-07T18:26:03.138Z"
     },
     {
       "id": "fiido_uk_8646532071725",
@@ -2028,11 +2096,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:25.310Z",
+      "last_verified": "2026-12-07T18:26:01.302Z",
       "lowest_price_30d": 449,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.199Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15274417947008",
@@ -2062,11 +2130,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.662Z",
+      "last_verified": "2026-12-07T18:25:57.614Z",
       "lowest_price_30d": 5399,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.136Z"
     },
     {
       "id": "e_bikeshop_co_uk_15274277765504",
@@ -2096,11 +2164,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.662Z",
+      "last_verified": "2026-12-07T18:25:57.614Z",
       "lowest_price_30d": 5749,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15273307439488",
@@ -2130,11 +2198,11 @@
       "first_seen": "2026-11-12",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.662Z",
+      "last_verified": "2026-12-07T18:25:57.615Z",
       "lowest_price_30d": 3949,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "cyrusher_uk_9006660419797",
@@ -2164,45 +2232,11 @@
       "first_seen": "2026-09-09",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:26.547Z",
+      "last_verified": "2026-12-07T18:26:02.391Z",
       "lowest_price_30d": 1399,
       "is_lowest_price_30d": false,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.199Z"
-    },
-    {
-      "id": "cyrusher_uk_8905427812565",
-      "title": "Glider Cargo E-Bike (Blue)",
-      "brand": "Cyrusher United Kingdom",
-      "retailer": "Cyrusher UK",
-      "country": "UK",
-      "currency": "GBP",
-      "symbol": "£",
-      "category": "Cargo",
-      "dealBucket": "Standard Deal",
-      "dealScore": 50,
-      "valueScore": 50,
-      "motor_power": "Specification not confirmed",
-      "battery": "2080Wh (52V 40Ah)",
-      "range_miles": "See retailer listing",
-      "max_speed": "Check retailer listing",
-      "is_uk_legal": false,
-      "rrp": 1799,
-      "sale_price": 1499,
-      "price_from": false,
-      "savings_amount": 300,
-      "discount_percentage": 17,
-      "image": "https://cdn.shopify.com/s/files/1/0627/5861/7301/files/GliderwithBag-3.jpg?v=1764129891",
-      "url": "https://www.cyrusher.co.uk/products/glider?variant=51166880235733",
-      "badge_text": "SAVE £300 (17% OFF)",
-      "first_seen": "2026-09-09",
-      "is_new": false,
-      "is_cached": false,
-      "last_verified": "2026-12-06T23:54:26.547Z",
-      "lowest_price_30d": 1299,
-      "is_lowest_price_30d": false,
-      "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.199Z"
+      "last_checked": "2026-12-07T18:26:03.138Z"
     },
     {
       "id": "e_bikeshop_co_uk_8278235676910",
@@ -2232,11 +2266,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:22.660Z",
+      "last_verified": "2026-12-07T18:25:58.361Z",
       "lowest_price_30d": 5299,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_8278230860014",
@@ -2266,11 +2300,11 @@
       "first_seen": "2026-10-28",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:22.660Z",
+      "last_verified": "2026-12-07T18:25:58.361Z",
       "lowest_price_30d": 5699,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "engwe_uk_8169600778422",
@@ -2300,11 +2334,11 @@
       "first_seen": "2026-09-09",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:23.159Z",
+      "last_verified": "2026-12-07T18:25:58.749Z",
       "lowest_price_30d": 2048,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15351351247232",
@@ -2334,11 +2368,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.030Z",
+      "last_verified": "2026-12-07T18:25:57.057Z",
       "lowest_price_30d": 2699,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.197Z"
+      "last_checked": "2026-12-07T18:26:03.136Z"
     },
     {
       "id": "e_bikeshop_co_uk_15274196468096",
@@ -2368,11 +2402,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.662Z",
+      "last_verified": "2026-12-07T18:25:57.615Z",
       "lowest_price_30d": 4099,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_8640524845294",
@@ -2402,11 +2436,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:22.173Z",
+      "last_verified": "2026-12-07T18:25:58.033Z",
       "lowest_price_30d": 4699,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "leisure_lakes_mondraker_level_r",
@@ -2434,11 +2468,11 @@
       "badge_text": "SAVE £1700 (28% OFF)",
       "first_seen": "2026-09-09",
       "is_new": false,
-      "last_verified": "2026-12-06T23:54:27.193Z",
+      "last_verified": "2026-12-07T18:26:03.132Z",
       "lowest_price_30d": 4299,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.199Z",
+      "last_checked": "2026-12-07T18:26:03.138Z",
       "is_cached": false
     },
     {
@@ -2469,45 +2503,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.663Z",
+      "last_verified": "2026-12-07T18:25:57.615Z",
       "lowest_price_30d": 5399,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
-    },
-    {
-      "id": "cyrusher_uk_7986263949525",
-      "title": "Trax 2.0 All-Terrain Electric Bike (Orange)",
-      "brand": "Cyrusher United Kingdom",
-      "retailer": "Cyrusher UK",
-      "country": "UK",
-      "currency": "GBP",
-      "symbol": "£",
-      "category": "Fat Tyre",
-      "dealBucket": "🔥 Mega Deal",
-      "dealScore": 46.3,
-      "valueScore": 46.3,
-      "motor_power": "Specification not confirmed",
-      "battery": "Specification not confirmed",
-      "range_miles": "See retailer listing",
-      "max_speed": "Check retailer listing",
-      "is_uk_legal": false,
-      "rrp": 2799,
-      "sale_price": 2299,
-      "price_from": true,
-      "savings_amount": 500,
-      "discount_percentage": 18,
-      "image": "https://cdn.shopify.com/s/files/1/0627/5861/7301/files/Cyrusher-E-Bike-Trax2.0-Main-Blue-11.jpg?v=1767939260",
-      "url": "https://www.cyrusher.co.uk/products/trax-ebike?variant=44009380020437",
-      "badge_text": "SAVE £500 (18% OFF)",
-      "first_seen": "2026-09-09",
-      "is_new": false,
-      "is_cached": false,
-      "last_verified": "2026-12-06T23:54:26.547Z",
-      "lowest_price_30d": 1999,
-      "is_lowest_price_30d": false,
-      "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.199Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "cyrusher_uk_7934768644309",
@@ -2537,11 +2537,11 @@
       "first_seen": "2026-09-09",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:26.547Z",
+      "last_verified": "2026-12-07T18:26:02.391Z",
       "lowest_price_30d": 2199,
       "is_lowest_price_30d": false,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.199Z"
+      "last_checked": "2026-12-07T18:26:03.138Z"
     },
     {
       "id": "e_bikeshop_co_uk_15273284239744",
@@ -2571,11 +2571,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.662Z",
+      "last_verified": "2026-12-07T18:25:57.615Z",
       "lowest_price_30d": 4649,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_14779054162304",
@@ -2605,45 +2605,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:22.173Z",
+      "last_verified": "2026-12-07T18:25:58.032Z",
       "lowest_price_30d": 5999,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
-    },
-    {
-      "id": "cyrusher_uk_8992605634773",
-      "title": "Loop 2.0 City Folding E-Bike (Black)",
-      "brand": "Cyrusher United Kingdom",
-      "retailer": "Cyrusher UK",
-      "country": "UK",
-      "currency": "GBP",
-      "symbol": "£",
-      "category": "Folding",
-      "dealBucket": "⚡ Budget Steal",
-      "dealScore": 45.7,
-      "valueScore": 45.7,
-      "motor_power": "250W Road Legal",
-      "battery": "Specification not confirmed",
-      "range_miles": "See retailer listing",
-      "max_speed": "15.5 mph (EAPC)",
-      "is_uk_legal": true,
-      "rrp": 799,
-      "sale_price": 699,
-      "price_from": true,
-      "savings_amount": 100,
-      "discount_percentage": 13,
-      "image": "https://cdn.shopify.com/s/files/1/0627/5861/7301/files/Cyrusher-Loop-City-Folding-E-Bike-Main-Black-07.jpg?v=1784881157",
-      "url": "https://www.cyrusher.co.uk/products/loop?variant=51590266290389",
-      "badge_text": "SAVE £100 (13% OFF)",
-      "first_seen": "2026-09-09",
-      "is_new": false,
-      "is_cached": false,
-      "last_verified": "2026-12-06T23:54:26.546Z",
-      "lowest_price_30d": 699,
-      "is_lowest_price_30d": true,
-      "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.199Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "engwe_uk_8269327138998",
@@ -2673,11 +2639,11 @@
       "first_seen": "2026-09-09",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:23.159Z",
+      "last_verified": "2026-12-07T18:25:58.748Z",
       "lowest_price_30d": 1099,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "fiido_uk_8646547767597",
@@ -2707,11 +2673,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:25.310Z",
+      "last_verified": "2026-12-07T18:26:01.302Z",
       "lowest_price_30d": 1399,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.199Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15351339581824",
@@ -2741,11 +2707,11 @@
       "first_seen": "2026-09-09",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.030Z",
+      "last_verified": "2026-12-07T18:25:57.057Z",
       "lowest_price_30d": 3399,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.197Z"
+      "last_checked": "2026-12-07T18:26:03.136Z"
     },
     {
       "id": "e_bikeshop_co_uk_14989705806208",
@@ -2775,11 +2741,11 @@
       "first_seen": "2026-11-11",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.663Z",
+      "last_verified": "2026-12-07T18:25:57.615Z",
       "lowest_price_30d": 5899,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_14962264473984",
@@ -2809,11 +2775,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:22.172Z",
+      "last_verified": "2026-12-07T18:25:58.032Z",
       "lowest_price_30d": 4499,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_8428177096942",
@@ -2843,11 +2809,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:22.173Z",
+      "last_verified": "2026-12-07T18:25:58.033Z",
       "lowest_price_30d": 8399,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "engwe_uk_8164311990454",
@@ -2877,11 +2843,11 @@
       "first_seen": "2026-09-09",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:23.159Z",
+      "last_verified": "2026-12-07T18:25:58.749Z",
       "lowest_price_30d": 1399,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15329443742080",
@@ -2911,11 +2877,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.662Z",
+      "last_verified": "2026-12-07T18:25:57.613Z",
       "lowest_price_30d": 2349,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.136Z"
     },
     {
       "id": "e_bikeshop_co_uk_15329404125568",
@@ -2945,11 +2911,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.662Z",
+      "last_verified": "2026-12-07T18:25:57.613Z",
       "lowest_price_30d": 2349,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.136Z"
     },
     {
       "id": "e_bikeshop_co_uk_15274240082304",
@@ -2979,11 +2945,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.662Z",
+      "last_verified": "2026-12-07T18:25:57.615Z",
       "lowest_price_30d": 7899,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_14989703905664",
@@ -3013,11 +2979,11 @@
       "first_seen": "2026-09-17",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.663Z",
+      "last_verified": "2026-12-07T18:25:57.615Z",
       "lowest_price_30d": 5399,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "engwe_uk_8765176447158",
@@ -3047,11 +3013,11 @@
       "first_seen": "2026-11-02",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:23.159Z",
+      "last_verified": "2026-12-07T18:25:58.748Z",
       "lowest_price_30d": 899,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "engwe_uk_8164313268406",
@@ -3081,11 +3047,11 @@
       "first_seen": "2026-09-09",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:23.159Z",
+      "last_verified": "2026-12-07T18:25:58.749Z",
       "lowest_price_30d": 1049,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "fiido_uk_9292643336493",
@@ -3115,11 +3081,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:25.127Z",
+      "last_verified": "2026-12-07T18:26:01.167Z",
       "lowest_price_30d": 1454,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.199Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15273325592960",
@@ -3149,11 +3115,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.662Z",
+      "last_verified": "2026-12-07T18:25:57.613Z",
       "lowest_price_30d": 4149,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.136Z"
     },
     {
       "id": "e_bikeshop_co_uk_15213392429440",
@@ -3183,11 +3149,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.663Z",
+      "last_verified": "2026-12-07T18:25:57.615Z",
       "lowest_price_30d": 3699,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15453855973760",
@@ -3217,11 +3183,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.662Z",
+      "last_verified": "2026-12-07T18:25:57.613Z",
       "lowest_price_30d": 2999,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.136Z"
     },
     {
       "id": "e_bikeshop_co_uk_15274492166528",
@@ -3251,11 +3217,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.662Z",
+      "last_verified": "2026-12-07T18:25:57.615Z",
       "lowest_price_30d": 3099,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "engwe_uk_8183413309622",
@@ -3285,11 +3251,11 @@
       "first_seen": "2026-09-09",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:23.159Z",
+      "last_verified": "2026-12-07T18:25:58.749Z",
       "lowest_price_30d": 899,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15273346105728",
@@ -3319,11 +3285,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.662Z",
+      "last_verified": "2026-12-07T18:25:57.613Z",
       "lowest_price_30d": 4449,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.136Z"
     },
     {
       "id": "engwe_uk_8800587808950",
@@ -3353,11 +3319,45 @@
       "first_seen": "2026-09-09",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:23.158Z",
+      "last_verified": "2026-12-07T18:25:58.748Z",
       "lowest_price_30d": 1099,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
+    },
+    {
+      "id": "cyrusher_uk_7573041316053",
+      "title": "XF800 PRO Mountain E-Bike (Grey)",
+      "brand": "Cyrusher United Kingdom",
+      "retailer": "Cyrusher UK",
+      "country": "UK",
+      "currency": "GBP",
+      "symbol": "£",
+      "category": "Fat Tyre",
+      "dealBucket": "Standard Deal",
+      "dealScore": 35.7,
+      "valueScore": 35.7,
+      "motor_power": "Specification not confirmed",
+      "battery": "Specification not confirmed",
+      "range_miles": "See retailer listing",
+      "max_speed": "Check retailer listing",
+      "is_uk_legal": false,
+      "rrp": 1199,
+      "sale_price": 1099,
+      "price_from": true,
+      "savings_amount": 100,
+      "discount_percentage": 8,
+      "image": "https://cdn.shopify.com/s/files/1/0627/5861/7301/files/Cyrusher-XF800-PRO-Full-suspension-E-Bike-Main-Grey-05.jpg?v=1794379623",
+      "url": "https://www.cyrusher.co.uk/products/xf800-ebike?variant=68171491672277",
+      "badge_text": "SAVE £100 (8% OFF)",
+      "first_seen": "2026-12-04",
+      "is_new": false,
+      "is_cached": false,
+      "last_verified": "2026-12-07T18:26:02.391Z",
+      "lowest_price_30d": 1099,
+      "is_lowest_price_30d": true,
+      "price_drop_amount": 0,
+      "last_checked": "2026-12-07T18:26:03.138Z"
     },
     {
       "id": "tenways_15088966173057",
@@ -3385,13 +3385,13 @@
       "url": "https://uk.tenways.com/products/cgo600?variant=54389562638721",
       "badge_text": "SAVE £100 (8% OFF)",
       "first_seen": "2026-12-04",
-      "is_new": true,
+      "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:27.192Z",
+      "last_verified": "2026-12-07T18:26:03.131Z",
       "lowest_price_30d": 1049,
       "is_lowest_price_30d": false,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.199Z"
+      "last_checked": "2026-12-07T18:26:03.138Z"
     },
     {
       "id": "fiido_uk_10053672927533",
@@ -3421,11 +3421,11 @@
       "first_seen": "2026-09-09",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:25.127Z",
+      "last_verified": "2026-12-07T18:26:01.167Z",
       "lowest_price_30d": 1271,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.199Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15351290003840",
@@ -3455,11 +3455,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.662Z",
+      "last_verified": "2026-12-07T18:25:57.613Z",
       "lowest_price_30d": 2499,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.136Z"
     },
     {
       "id": "e_bikeshop_co_uk_15274380263808",
@@ -3489,11 +3489,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.662Z",
+      "last_verified": "2026-12-07T18:25:57.614Z",
       "lowest_price_30d": 8999,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.136Z"
     },
     {
       "id": "e_bikeshop_co_uk_15265394164096",
@@ -3523,11 +3523,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.663Z",
+      "last_verified": "2026-12-07T18:25:57.615Z",
       "lowest_price_30d": 6699,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "fiido_uk_9981279502637",
@@ -3557,11 +3557,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:25.127Z",
+      "last_verified": "2026-12-07T18:26:01.167Z",
       "lowest_price_30d": 1545,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.199Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "engwe_uk_8773869109430",
@@ -3591,11 +3591,11 @@
       "first_seen": "2026-11-02",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:23.159Z",
+      "last_verified": "2026-12-07T18:25:58.748Z",
       "lowest_price_30d": 1748,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15265362837888",
@@ -3625,11 +3625,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.663Z",
+      "last_verified": "2026-12-07T18:25:57.615Z",
       "lowest_price_30d": 5799,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15265357070720",
@@ -3659,11 +3659,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.663Z",
+      "last_verified": "2026-12-07T18:25:57.615Z",
       "lowest_price_30d": 5799,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "engwe_uk_8815718695094",
@@ -3693,11 +3693,11 @@
       "first_seen": "2026-09-09",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:23.158Z",
+      "last_verified": "2026-12-07T18:25:58.748Z",
       "lowest_price_30d": 2148,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "engwe_uk_8169596223670",
@@ -3727,11 +3727,11 @@
       "first_seen": "2026-09-09",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:23.159Z",
+      "last_verified": "2026-12-07T18:25:58.749Z",
       "lowest_price_30d": 2748,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "pedalgo_uk_10154801561864",
@@ -3761,11 +3761,11 @@
       "first_seen": "2026-09-09",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:24.605Z",
+      "last_verified": "2026-12-07T18:26:00.490Z",
       "lowest_price_30d": 2699,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15262688575872",
@@ -3795,11 +3795,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.663Z",
+      "last_verified": "2026-12-07T18:25:57.615Z",
       "lowest_price_30d": 2899,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15265378500992",
@@ -3829,11 +3829,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.663Z",
+      "last_verified": "2026-12-07T18:25:57.615Z",
       "lowest_price_30d": 4899,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15265361953152",
@@ -3863,11 +3863,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.663Z",
+      "last_verified": "2026-12-07T18:25:57.615Z",
       "lowest_price_30d": 4899,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15251699401088",
@@ -3897,11 +3897,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.663Z",
+      "last_verified": "2026-12-07T18:25:57.615Z",
       "lowest_price_30d": 3299,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15251693142400",
@@ -3931,11 +3931,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.663Z",
+      "last_verified": "2026-12-07T18:25:57.615Z",
       "lowest_price_30d": 3299,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15251665092992",
@@ -3965,11 +3965,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.663Z",
+      "last_verified": "2026-12-07T18:25:57.615Z",
       "lowest_price_30d": 3099,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15251731317120",
@@ -3999,11 +3999,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.663Z",
+      "last_verified": "2026-12-07T18:25:57.615Z",
       "lowest_price_30d": 2649,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15251712704896",
@@ -4033,11 +4033,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.663Z",
+      "last_verified": "2026-12-07T18:25:57.615Z",
       "lowest_price_30d": 2649,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15351285612928",
@@ -4067,11 +4067,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.662Z",
+      "last_verified": "2026-12-07T18:25:57.613Z",
       "lowest_price_30d": 2599,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.136Z"
     },
     {
       "id": "e_bikeshop_co_uk_15251744522624",
@@ -4101,11 +4101,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.663Z",
+      "last_verified": "2026-12-07T18:25:57.615Z",
       "lowest_price_30d": 2999,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15453830316416",
@@ -4135,11 +4135,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.662Z",
+      "last_verified": "2026-12-07T18:25:57.613Z",
       "lowest_price_30d": 4899,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.136Z"
     },
     {
       "id": "e_bikeshop_co_uk_15273358164352",
@@ -4169,11 +4169,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.662Z",
+      "last_verified": "2026-12-07T18:25:57.613Z",
       "lowest_price_30d": 5599,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.136Z"
     },
     {
       "id": "e_bikeshop_co_uk_15265363788160",
@@ -4203,11 +4203,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.663Z",
+      "last_verified": "2026-12-07T18:25:57.615Z",
       "lowest_price_30d": 3749,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15265429913984",
@@ -4237,11 +4237,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.663Z",
+      "last_verified": "2026-12-07T18:25:57.615Z",
       "lowest_price_30d": 2599,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15265414840704",
@@ -4271,11 +4271,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.663Z",
+      "last_verified": "2026-12-07T18:25:57.615Z",
       "lowest_price_30d": 2599,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.137Z"
     },
     {
       "id": "e_bikeshop_co_uk_15273444376960",
@@ -4305,11 +4305,11 @@
       "first_seen": "2026-09-10",
       "is_new": false,
       "is_cached": false,
-      "last_verified": "2026-12-06T23:54:21.662Z",
+      "last_verified": "2026-12-07T18:25:57.613Z",
       "lowest_price_30d": 4699,
       "is_lowest_price_30d": true,
       "price_drop_amount": 0,
-      "last_checked": "2026-12-06T23:54:27.198Z"
+      "last_checked": "2026-12-07T18:26:03.136Z"
     }
   ]
 }
